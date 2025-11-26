@@ -1,0 +1,62 @@
+
+gameplay.png
+size: 4096, 4096
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+asteroid72
+  rotate: false
+  xy: 984, 1144
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+asteroid128
+  rotate: false
+  xy: 984, 1144
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+asteroid92
+  rotate: false
+  xy: 984, 1144
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+astronaut48
+  rotate: false
+  xy: 2, 364
+  size: 980, 980
+  orig: 980, 980
+  offset: 0, 0
+  index: -1
+astronaut52
+  rotate: false
+  xy: 2, 364
+  size: 980, 980
+  orig: 980, 980
+  offset: 0, 0
+  index: -1
+background
+  rotate: false
+  xy: 2504, 3405
+  size: 556, 441
+  orig: 556, 441
+  offset: 0, 0
+  index: -1
+jaje64
+  rotate: false
+  xy: 2, 2
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+rocket64
+  rotate: false
+  xy: 2, 1346
+  size: 2500, 2500
+  orig: 2500, 2500
+  offset: 0, 0
+  index: -1
